@@ -8,25 +8,29 @@
 <meta name="description" content="日本からスリランカへ。美しい自然と文化を楽しむ特別な旅をご紹介します。">
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,"Noto Sans JP",sans-serif;color:#17345b}
-header{padding:16px 5%;display:flex;justify-content:space-between;align-items:center;background:white;position:sticky;top:0;z-index:5}
-.logo{font-size:23px;font-weight:bold;color:#07539a}
+body{margin:0;font-family:Arial,"Noto Sans JP",sans-serif;color:#17345b;line-height:1.7}
+header{padding:16px 5%;display:flex;justify-content:space-between;align-items:center;background:white;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #0001}
+.logo{font-size:22px;font-weight:bold;color:#07539a}
 nav a{margin:0 10px;text-decoration:none;color:#17345b;font-size:14px}
-.hero{min-height:480px;padding:90px 7%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#001b35aa,transparent),url('https://images.unsplash.com/photo-1588598198321-9735fd5f4f5a?auto=format&fit=crop&w=1800&q=85') center/cover}
-.hero h1{font-size:clamp(35px,6vw,65px);max-width:700px}
+.hero{min-height:490px;padding:80px 7%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#001b35bb,transparent),url('https://images.unsplash.com/photo-1588598198321-9735fd5f4f5a?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero h1{font-size:clamp(35px,6vw,65px);max-width:700px;line-height:1.3}
 .hero p{font-size:19px}
-.btn{display:inline-block;background:#f6ad19;color:#17345b;padding:15px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:15px}
+.btn{display:inline-block;background:#f6ad19;color:#17345b;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:12px}
 section{padding:55px 6%}
 h2{text-align:center;font-size:30px}
 .intro{text-align:center;color:#66778c}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
-.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px #0002}
-.card img{width:100%;height:180px;object-fit:cover}
+.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px #0002;transition:transform .2s}
+.card:hover{transform:translateY(-5px)}
+.card img{width:100%;height:190px;object-fit:cover}
 .card div{padding:17px}
-.card h3{margin-top:0}
+.card h3{margin-top:0;color:#07539a}
 .info{background:#eef6ff;text-align:center}
+.tour-card{text-align:center}
+.tour-card img{height:180px}
+.tour-card p{color:#66778c}
 .contact{text-align:center;background:#07539a;color:white}
-.contact a{background:#20b65a;color:white}
+.contact .btn{background:#20b65a;color:white}
 footer{text-align:center;padding:25px;background:#102d4d;color:white}
 @media(max-width:650px){
 header{flex-direction:column;gap:12px}
@@ -67,11 +71,11 @@ section{padding:40px 5%}
 </div>
 <div class="card">
 <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80" alt="Tea plantations">
-<div><h3>紅茶の里</h3><p>美しい緑の茶畑と自然を満喫。</p></div>
+<div><h3>紅茶の里・ヌワラエリヤ</h3><p>美しい緑の茶畑と自然を満喫。</p></div>
 </div>
 <div class="card">
 <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=80" alt="Beach">
-<div><h3>ビーチリゾート</h3><p>青い海と美しいビーチでリラックス。</p></div>
+<div><h3>ミリッサのビーチ</h3><p>青い海と美しいビーチでリラックス。</p></div>
 </div>
 </div>
 </section>
@@ -80,9 +84,18 @@ section{padding:40px 5%}
 <h2>おすすめの旅行プラン</h2>
 <p>お客様のご希望に合わせた旅行をご紹介します。</p>
 <div class="cards">
-<div class="card"><div><h3>自然と文化の旅</h3><p>シギリヤや古代都市を巡る旅。</p></div></div>
-<div class="card"><div><h3>ビーチリゾートの旅</h3><p>美しい海辺でゆっくり過ごす旅。</p></div></div>
-<div class="card"><div><h3>紅茶と列車の旅</h3><p>山々と紅茶畑を楽しむ旅。</p></div></div>
+<div class="card tour-card">
+<img src="https://images.unsplash.com/photo-1588258524675-c4d8c9f9c0c5?auto=format&fit=crop&w=800&q=80" alt="Culture tour">
+<div><h3>自然と文化の旅</h3><p>シギリヤや古代都市を巡る旅。</p></div>
+</div>
+<div class="card tour-card">
+<img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=80" alt="Beach tour">
+<div><h3>ビーチリゾートの旅</h3><p>美しい海辺でゆっくり過ごす旅。</p></div>
+</div>
+<div class="card tour-card">
+<img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80" alt="Tea tour">
+<div><h3>紅茶と列車の旅</h3><p>山々と紅茶畑を楽しむ旅。</p></div>
+</div>
 </div>
 </section>
 
@@ -95,10 +108,7 @@ section{padding:40px 5%}
 <section class="contact" id="contact">
 <h2>スリランカ旅行について相談する</h2>
 <p>あなたの理想の旅行について、お気軽にお問い合わせください。</p>
-<a btn" href="mailto:thanuka23700@gmail.com
-
 <a class="btn" href="mailto:thanuka23700@gmail.com?subject=Sri%20Lanka%20Travel%20Inquiry">お問い合わせはこちら</a>
-
 </section>
 
 <footer>
